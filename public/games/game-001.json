@@ -1,0 +1,34 @@
+{
+  "id": "001",
+  "title": "洛杉矶湖人 vs 金州勇士",
+  "homeTeam": {
+    "id": "lakers",
+    "name": "洛杉矶湖人",
+    "abbreviation": "洛杉矶",
+    "logo": "",
+    "players": [
+      { "id": "player-勒布朗·詹姆斯", "name": "勒布朗·詹姆斯", "jerseyNumber": 23, "position": "SF" },
+      { "id": "player-安东尼·戴维斯", "name": "安东尼·戴维斯", "jerseyNumber": 3, "position": "PF" },
+      { "id": "player-德安吉洛·拉塞尔", "name": "德安吉洛·拉塞尔", "jerseyNumber": 1, "position": "PG" },
+      { "id": "player-奥斯汀·里夫斯", "name": "奥斯汀·里夫斯", "jerseyNumber": 15, "position": "SG" },
+      { "id": "player-鲁伊·八村塁", "name": "鲁伊·八村塁", "jerseyNumber": 28, "position": "SF" }
+    ]
+  },
+  "awayTeam": {
+    "id": "warriors",
+    "name": "金州勇士",
+    "abbreviation": "金州",
+    "logo": "",
+    "players": [
+      { "id": "player-斯蒂芬·库里", "name": "斯蒂芬·库里", "jerseyNumber": 30, "position": "PG" },
+      { "id": "player-克莱·汤普森", "name": "克莱·汤普森", "jerseyNumber": 11, "position": "SG" },
+      { "id": "player-德雷蒙德·格林", "name": "德雷蒙德·格林", "jerseyNumber": 23, "position": "PF" },
+      { "id": "player-安德鲁·威金斯", "name": "安德鲁·威金斯", "jerseyNumber": 22, "position": "SF" },
+      { "id": "player-凯沃恩·鲁尼", "name": "凯沃恩·鲁尼", "jerseyNumber": 5, "position": "C" }
+    ]
+  },
+  "date": "2024-03-15",
+  "venue": "斯台普斯中心",
+  "status": "finished",
+  "eventsFile": "game-001.txt"
+}
